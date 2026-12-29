@@ -5,6 +5,7 @@ const framing = {
   "father.jpeg": { width: "185%", objectPosition: "50% 34%" },
   "mother.jpeg": { width: "145%", objectPosition: "50% 18%" },
   "sister.jpeg": { width: "165%", objectPosition: "50% 34%" },
+  "younger-sister.jpeg": { width: "425%", objectPosition: "50% 66%", translate: "-3.5% 0" },
   "elder-brother.jpeg": { width: "135%" },
   "brother.jpeg": { width: "140%" },
 };
