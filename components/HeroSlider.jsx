@@ -16,7 +16,7 @@ export default function HeroSlider({ scenes }) {
           <div className="now" aria-live={playing ? "off" : "polite"}>
             <h2>{now.name}</h2>
             {now.note && <p className="note2">{now.note}</p>}
-            <p><b>{now.weekday}, {now.day} {now.month}</b>{now.time && ` ? ${now.time}`}</p>
+            <p><b>{now.weekday}, {now.day} {now.month}</b>{now.time && `, ${now.time}`}</p>
             {now.place && <p>{now.place}</p>}
           </div>
           <div className="row">
