@@ -1,0 +1,23 @@
+{
+  "name": "shalini-nishant-wedding-bride",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "setup:drive": "node scripts/setup-drive.mjs"
+  },
+  "engines": {
+    "node": ">=20.9"
+  },
+  "dependencies": {
+    "@fontsource/hind": "^6.0.0",
+    "@fontsource/yatra-one": "^6.0.0",
+    "client-zip": "^2.6.0",
+    "next": "^16.5.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1"
+  }
+}
